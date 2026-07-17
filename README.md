@@ -18,7 +18,7 @@ YouTube 4K60 VP9 HDR with hardware decoding on RK3588
 
 🔊 **[HDMI-input audio capture driver](https://github.com/sky-rk3588/rk3588-hdmirx-audio)** —
 audio support for the mainline Synopsys HDMI RX driver
-([RFC on linux-media](https://lore.kernel.org/linux-media/20260715051939.64652-1-royalnet026@gmail.com/))
+([PATCH v2 on linux-media](https://lore.kernel.org/linux-media/20260715200834.8486-1-royalnet026@gmail.com/))
 
 🛠️ **rkvdec fixes in the Beryllium kernel** — VP9 Profile 2 (10-bit) decode
 enablement and a stride fix for portrait video
@@ -32,5 +32,13 @@ a Serbian-language, plain-words guide to sending your first kernel patch
 Step by step, with notes. Every project here was built by reading logs,
 asking questions, keeping backups, and celebrating small wins. If I can do
 it, so can you — that's the whole point of writing it down.
+
+## Team: Igor & Claude 🤝
+
+I build all of this side by side with **Claude** (Anthropic's AI) — we
+debug together, read logs together, and learn together. Every command
+runs through my hands, every patch is tested on my hardware and signed
+with my name — but the map we follow is drawn by two. Honest credit
+where it's due, same as `Assisted-by:` in a kernel patch.
 
 📫 royalnet026@gmail.com
