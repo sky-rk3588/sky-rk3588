@@ -16,9 +16,10 @@ YouTube 4K60 VP9 HDR with hardware decoding on RK3588
 🖥️ **HDMI Colorspace kernel patch** — enables the KWin HDR toggle on RK3588
 ([on dri-devel](https://lore.kernel.org/dri-devel/20260714202850.40999-1-royalnet026@gmail.com/))
 
-🔊 **[HDMI-input audio capture driver](https://github.com/sky-rk3588/rk3588-hdmirx-audio)** —
-audio support for the mainline Synopsys HDMI RX driver
-([PATCH v2 on linux-media](https://lore.kernel.org/linux-media/20260715200834.8486-1-royalnet026@gmail.com/))
+🔊 [HDMI-input audio capture driver](https://github.com/sky-rk3588/rk3588-hdmirx-audio) — audio support for the mainline Synopsys HDMI RX driver ([PATCH v4 on linux-media](https://lore.kernel.org/linux-media/20260721064115.64809-1-royalnet026@gmail.com/) — fully reviewed, Reviewed-by on all four patches, awaiting pickup)
+
+🧠 [NPU DVFS for the mainline rocket driver](https://github.com/sky-rk3588/rk3588-npu-gpu) — RK3588 NPU from 200 MHz to 1 GHz: devfreq with genpd-safe scaling, thermal chain, voltage guard, and a bit-exact measurement corpus ([RFC on dri-devel](https://lore.kernel.org/linux-rockchip/20260801131656.58450-1-royalnet026@gmail.com/); [clocks-by-name fix](https://lore.kernel.org/linux-rockchip/20260729130743.128876-1-royalnet026@gmail.com/) with Reviewed-by & Tested-by)
+⚡ [Mali-G610 at 1 GHz](https://github.com/sky-rk3588/rk3588-npu-gpu/tree/main/gpu) — the supported SCMI/PVTPLL path on RK3588: Jonas Karlman's clk series backported, tested deploy guide, +12.5% glmark2
 
 🛠️ **rkvdec fixes in the Beryllium kernel** — VP9 Profile 2 (10-bit) decode
 enablement and a stride fix for portrait video
